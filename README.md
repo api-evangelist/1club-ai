@@ -72,16 +72,189 @@
 
 Everything profiled for 1club is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/1club-ai/](https://apis.io/providers/1club-ai/)** — or go straight to one of the APIs or properties below.
 
+### APIs (51)
+
+- [1club Account API](https://apis.io/apis/1club-ai/1club-ai-account-api/) — The Account API from 1club, for account.
+- [1club Area Blocks API](https://apis.io/apis/1club-ai/1club-ai-area-blocks-api/) — The Area Blocks API from 1club, for area blocks.
+- [1club Areas API](https://apis.io/apis/1club-ai/1club-ai-areas-api/) — The Areas API from 1club, for areas.
+- [1club Automations API](https://apis.io/apis/1club-ai/1club-ai-automations-api/) — The Automations API from 1club, for automations.
+- [1club Booking Policies API](https://apis.io/apis/1club-ai/1club-ai-booking-policies-api/) — The Booking Policies API from 1club, for booking policies.
+- [1club Bookings API](https://apis.io/apis/1club-ai/1club-ai-bookings-api/) — The Bookings API from 1club, for bookings.
+- [1club Brand Book API](https://apis.io/apis/1club-ai/1club-ai-brand-book-api/) — The Brand Book API from 1club, for brand book.
+- [1club Check Ins API](https://apis.io/apis/1club-ai/1club-ai-check-ins-api/) — The Check-ins API from 1club, for check-ins.
+- [1club Classes API](https://apis.io/apis/1club-ai/1club-ai-classes-api/) — The Classes API from 1club, for classes.
+- [1club Clubs API](https://apis.io/apis/1club-ai/1club-ai-clubs-api/) — The Clubs API from 1club, for clubs.
+- [1club Competitors API](https://apis.io/apis/1club-ai/1club-ai-competitors-api/) — The Competitors API from 1club, for competitors.
+- [1club Contact notes API](https://apis.io/apis/1club-ai/1club-ai-contact-notes-api/) — The Contact notes API from 1club, for contact notes.
+- [1club Contacts API](https://apis.io/apis/1club-ai/1club-ai-contacts-api/) — The Contacts API from 1club, for contacts.
+- [1club Content API](https://apis.io/apis/1club-ai/1club-ai-content-api/) — The Content API from 1club, for content.
+- [1club Custom Fields API](https://apis.io/apis/1club-ai/1club-ai-custom-fields-api/) — The Custom Fields API from 1club, for custom fields.
+- [1club Document Rules API](https://apis.io/apis/1club-ai/1club-ai-document-rules-api/) — The Document Rules API from 1club, for document rules.
+- [1club Events API](https://apis.io/apis/1club-ai/1club-ai-events-api/) — The Events API from 1club, for events.
+- [1club External Programs API](https://apis.io/apis/1club-ai/1club-ai-external-programs-api/) — The External Programs API from 1club, for external programs.
+- [1club Form submissions API](https://apis.io/apis/1club-ai/1club-ai-form-submissions-api/) — The Form submissions API from 1club, for form submissions.
+- [1club Forms API](https://apis.io/apis/1club-ai/1club-ai-forms-api/) — The Forms API from 1club, for forms.
+- [1club Gift cards API](https://apis.io/apis/1club-ai/1club-ai-gift-cards-api/) — The Gift cards API from 1club, for gift cards.
+- [1club Instructors API](https://apis.io/apis/1club-ai/1club-ai-instructors-api/) — The Instructors API from 1club, for instructors.
+- [1club Invoices API](https://apis.io/apis/1club-ai/1club-ai-invoices-api/) — The Invoices API from 1club, for invoices.
+- [1club Media API](https://apis.io/apis/1club-ai/1club-ai-media-api/) — The Media API from 1club, for media.
+- [1club Member Accounts API](https://apis.io/apis/1club-ai/1club-ai-member-accounts-api/) — The Member Accounts API from 1club, for member accounts.
+- [1club Memberships API](https://apis.io/apis/1club-ai/1club-ai-memberships-api/) — The Memberships API from 1club, for memberships.
+- [1club Messages API](https://apis.io/apis/1club-ai/1club-ai-messages-api/) — The Messages API from 1club, for messages.
+- [1club Notifications API](https://apis.io/apis/1club-ai/1club-ai-notifications-api/) — The Notifications API from 1club, for notifications.
+- [1club Pay Rate Policies API](https://apis.io/apis/1club-ai/1club-ai-pay-rate-policies-api/) — The Pay Rate Policies API from 1club, for pay rate policies.
+- [1club Payment Methods API](https://apis.io/apis/1club-ai/1club-ai-payment-methods-api/) — The Payment Methods API from 1club, for payment methods.
+- [1club Payments API](https://apis.io/apis/1club-ai/1club-ai-payments-api/) — The Payments API from 1club, for payments.
+- [1club Plans API](https://apis.io/apis/1club-ai/1club-ai-plans-api/) — The Plans API from 1club, for plans.
+- [1club Platform Website API](https://apis.io/apis/1club-ai/1club-ai-platform-website-api/) — The Platform Website API from 1club, for platform website.
+- [1club Pricing Rules API](https://apis.io/apis/1club-ai/1club-ai-pricing-rules-api/) — The Pricing Rules API from 1club, for pricing rules.
+- [1club Products API](https://apis.io/apis/1club-ai/1club-ai-products-api/) — The Products API from 1club, for products.
+- [1club Promotions API](https://apis.io/apis/1club-ai/1club-ai-promotions-api/) — The Promotions API from 1club, for promotions.
+- [1club Reports API](https://apis.io/apis/1club-ai/1club-ai-reports-api/) — The Reports API from 1club, for reports.
+- [1club Revenue Accounts API](https://apis.io/apis/1club-ai/1club-ai-revenue-accounts-api/) — The Revenue Accounts API from 1club, for revenue accounts.
+- [1club Reviews API](https://apis.io/apis/1club-ai/1club-ai-reviews-api/) — The Reviews API from 1club, for reviews.
+- [1club Service Categories API](https://apis.io/apis/1club-ai/1club-ai-service-categories-api/) — The Service Categories API from 1club, for service categories.
+- [1club Services API](https://apis.io/apis/1club-ai/1club-ai-services-api/) — The Services API from 1club, for services.
+- [1club Setup API](https://apis.io/apis/1club-ai/1club-ai-setup-api/) — The Setup API from 1club, for setup.
+- [1club Signed documents API](https://apis.io/apis/1club-ai/1club-ai-signed-documents-api/) — The Signed documents API from 1club, for signed documents.
+- [1club Social Posts API](https://apis.io/apis/1club-ai/1club-ai-social-posts-api/) — The Social Posts API from 1club, for social posts.
+- [1club Staff API](https://apis.io/apis/1club-ai/1club-ai-staff-api/) — The Staff API from 1club, for staff.
+- [1club Staff Roster API](https://apis.io/apis/1club-ai/1club-ai-staff-roster-api/) — The Staff Roster API from 1club, for staff roster.
+- [1club Tags API](https://apis.io/apis/1club-ai/1club-ai-tags-api/) — The Tags API from 1club, for tags.
+- [1club Templates API](https://apis.io/apis/1club-ai/1club-ai-templates-api/) — The Templates API from 1club, for templates.
+- [1club Transactions API](https://apis.io/apis/1club-ai/1club-ai-transactions-api/) — The Transactions API from 1club, for transactions.
+- [1club Webhooks API](https://apis.io/apis/1club-ai/1club-ai-webhooks-api/) — The Webhooks API from 1club, for webhooks.
+- [1club Website API](https://apis.io/apis/1club-ai/1club-ai-website-api/) — The Website API from 1club, for website.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [1Club Ai Webhooks](https://apis.io/asyncapis/1club-ai/1club-ai-webhooks/)
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [1club Agentic Access](https://apis.io/agentic-access/1club-ai/1club-ai-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [PlatformBooking](https://apis.io/schemas/1club-ai/1club-ai-platform-booking/)
+- [PlatformBookingPolicyCreate](https://apis.io/schemas/1club-ai/1club-ai-platform-booking-policy-create/)
+- [PlatformBookingPolicyUpdate](https://apis.io/schemas/1club-ai/1club-ai-platform-booking-policy-update/)
+- [PlatformForm](https://apis.io/schemas/1club-ai/1club-ai-platform-form/)
+- [PlatformFormCreate](https://apis.io/schemas/1club-ai/1club-ai-platform-form-create/)
+- [PlatformFormUpdate](https://apis.io/schemas/1club-ai/1club-ai-platform-form-update/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [1Club Ai Context](https://apis.io/jsonld/1club-ai/1club-ai-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [1club API Rules](https://apis.io/rules/1club-ai/1club-ai-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [1club Authentication](https://apis.io/security/1club-ai/1club-ai-authentication/)
+- [1club Domain Security](https://apis.io/security/1club-ai/1club-ai-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [1club Scopes](https://apis.io/scopes/1club-ai/1club-ai-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [1club Plans Pricing](https://apis.io/plans/1club-ai/1club-ai-plans-pricing/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://1club.ai)
 - [Documentation](https://docs.1club.ai/api-reference/introduction)
+- [Getting started](https://docs.1club.ai/quickstart)
+- [API reference](https://docs.1club.ai/api-reference/introduction)
+- [Pricing](https://1club.ai/pricing)
+- [Support](https://1club.ai/contact)
+- [Changelog](https://docs.1club.ai/changelog)
+- [Blog](https://1club.ai/blog)
+- [Terms of service](https://1club.ai/terms)
+- [Privacy policy](https://1club.ai/privacy)
+- [Status](https://status.1club.ai/)
 
 ## API Evangelist rating
 
-Not yet rated. See [apis.io/providers/1club-ai/](https://apis.io/providers/1club-ai/).
+**Kin Score 62.9** — strong · rubric 0.43.0 · scored 2026-12-28
+
+| Facet | Score |
+|---|---|
+| Discoverability | 81.7 |
+| Contract quality | 69.3 |
+| Contract governance | 79.1 |
+| Operational transparency | 42.9 |
+| Developer ergonomics | 52.8 |
+| Access clarity | 48.5 |
+
+**Agent readiness 68.6** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
+| Rate Limit Signal | — |
+| Event Surface Described | verified |
+| Agent Skills | documented (partial credit) |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | partial |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | yes |
+| Unattended Agent Grants | na |
+| Oss Agent Tooling | na |
+| Cli | na |
+| Oss License Coverage | na |
+| Usage API | na |
+| MCP Registry Listing | na |
+| Model Metadata | na |
+| Per Operation Cost Declared | na |
+| Ratelimit Headers Declared | na |
+
+**Regulatory alignment 29.1** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/1club-ai/](https://apis.io/providers/1club-ai/).
 
 ## How this profile is made
 
